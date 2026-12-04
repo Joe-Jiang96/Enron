@@ -1,0 +1,5 @@
+step,emails
+SPE subset (unique emails),911
+with a sender and at least one recipient,829
+not a mass mailing (<= 20 recipients),791
+with at least one sender-to-recipient link,752

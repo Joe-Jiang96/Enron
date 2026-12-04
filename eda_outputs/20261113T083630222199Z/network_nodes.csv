@@ -1,0 +1,780 @@
+address,type,custodian,emails_handled,emails_sent,emails_received,correspondents,betweenness,rank
+sara.shackleton@enron.com,custodian,shackleton-s,210,73,137,58,0.11783224357148554,1
+mary.cook@enron.com,"Enron address, no mailbox",,99,46,53,63,0.13629183363148345,2
+mark.taylor@enron.com,custodian,taylor-m,41,8,33,19,0.009910933570735171,3
+carol.clair@enron.com,custodian,stclair-c,41,21,20,26,0.019359792329926174,4
+louise.kitchen@enron.com,custodian,kitchen-l,39,7,32,22,0.039707475566422776,5
+lisa.mellencamp@enron.com,"Enron address, no mailbox",,37,7,30,28,0.06169239622784838,6
+stuart.zisman@enron.com,"Enron address, no mailbox",,36,3,33,20,0.02800642330429642,7
+scott.sefton@enron.com,"Enron address, no mailbox",,35,8,27,29,0.04678845118765964,8
+gordon.mckillop@enron.com,"Enron address, no mailbox",,35,7,28,30,0.04911003436667219,9
+j.kaminski@enron.com,custodian,kaminski-v,33,24,9,13,0.014723488308211394,10
+james.derrick@enron.com,custodian,derrick-j,32,16,16,21,0.052659968752059506,11
+ryan.siurek@enron.com,"Enron address, no mailbox",,31,2,29,17,0.011323066759144861,12
+kay.mann@enron.com,custodian,mann-k,30,20,10,24,0.04604173148749837,13
+vkaminski@aol.com,outside Enron,,29,5,24,5,0.004423160182222158,14
+julia.murray@enron.com,"Enron address, no mailbox",,27,1,26,10,0.008978866797214676,15
+rick.buy@enron.com,custodian,buy-r,27,8,19,23,0.07196498881775604,16
+vince.kaminski@enron.com,custodian,kaminski-v,26,13,13,9,0.005474186820449497,17
+andrea.reed@enron.com,"Enron address, no mailbox",,25,3,22,14,0.01874835972738859,18
+joel.ephross@enron.com,"Enron address, no mailbox",,23,9,14,19,0.04150927170321855,19
+julia.chin@enron.com,"Enron address, no mailbox",,23,4,19,8,2.7943153419888742e-05,20
+j..kean@enron.com,custodian,kean-s,22,2,20,11,0.011635322305067952,21
+annmarie.tiller@enron.com,"Enron address, no mailbox",,21,1,20,12,0.008057136892807857,22
+hope.vargas@enron.com,"Enron address, no mailbox",,21,0,21,9,0.04337445712945129,23
+travis.mccullough@enron.com,"Enron address, no mailbox",,20,3,17,16,0.14056233471878338,24
+brent.vasconcellos@enron.com,"Enron address, no mailbox",,20,2,18,13,0.0240076594871942,25
+kaye.ellis@enron.com,custodian,shackleton-s,19,5,14,17,0.007935878231378932,26
+david.delainey@enron.com,custodian,delainey-d,18,14,4,27,0.07154798341281382,27
+mary.fischer@enron.com,custodian,fischer-m,17,4,13,7,0.006005468411483438,28
+richard.lydecker@enron.com,"Enron address, no mailbox",,17,10,7,14,0.032892320630054254,29
+brian.schwertner@enron.com,"Enron address, no mailbox",,17,2,15,6,0.04091347206776662,30
+michael.galvan@enron.com,"Enron address, no mailbox",,17,0,17,7,0.0030020441236659713,31
+danny.mccarty@enron.com,custodian,mccarty-d,17,0,17,2,0.004385456885456885,32
+.palmer@enron.com,"Enron address, no mailbox",,16,3,13,11,0.00788705347825971,33
+stephen.dowd@enron.com,"Enron address, no mailbox",,16,0,16,1,0.0,34
+julie.armstrong@enron.com,"Enron address, no mailbox",,16,16,0,2,0.003275418275418275,35
+ron.baker@enron.com,"Enron address, no mailbox",,16,5,11,16,0.018929169446804027,36
+dana.davis@enron.com,custodian,davis-d,16,3,13,13,0.053033012069233054,37
+karen.denne@enron.com,"Enron address, no mailbox",,15,6,9,34,0.09931271965220378,38
+m..love@enron.com,custodian,love-p,15,11,4,20,0.04233664384040324,39
+c..williams@enron.com,"Enron address, no mailbox",,14,1,13,3,0.009331358944801025,40
+wes.colwell@enron.com,"Enron address, no mailbox",,14,1,13,9,0.0077538680541657185,41
+barton.clark@enron.com,"Enron address, no mailbox",,14,7,7,6,0.004926189543605216,42
+john.swafford@enron.com,"Enron address, no mailbox",,14,8,6,7,0.004899721149721133,43
+brenda.funk@enron.com,"Enron address, no mailbox",,14,3,11,6,0.00020391505591691895,44
+angela.davis@enron.com,"Enron address, no mailbox",,13,4,9,10,0.010616835379930646,45
+bob.butts@enron.com,"Enron address, no mailbox",,13,0,13,9,0.03688021182614982,46
+facundo.caminos@enron.com,"Enron address, no mailbox",,13,3,10,4,0.0011160462288281837,47
+rakesh.bharati@enron.com,"Enron address, no mailbox",,13,3,10,7,0.0010470190380017486,48
+john.lavorato@enron.com,custodian,lavorato-j,13,2,11,10,0.013359831130463415,49
+sally.beck@enron.com,custodian,beck-s,12,1,11,4,0.005969567858070057,50
+kenneth.lay@enron.com,custodian,lay-k,12,0,12,10,0.015321747427128144,51
+ben.glisan@enron.com,"Enron address, no mailbox",,12,2,10,15,0.030071839150555092,52
+george.mckean@enron.com,"Enron address, no mailbox",,11,0,11,6,0.0014654718914310025,53
+mitch.robinson@enron.com,"Enron address, no mailbox",,11,2,9,4,0.0013108003142613474,54
+greg.whalley@enron.com,custodian (name match),whalley-g,11,0,11,9,0.011304896300481133,55
+richard.causey@enron.com,"Enron address, no mailbox",,10,1,9,11,0.015552665638391314,56
+gerald.nemec@enron.com,custodian,nemec-g,10,2,8,9,0.010116675906716742,57
+lance.schuler-legal@enron.com,"Enron address, no mailbox",,10,1,9,10,0.04164532954683365,58
+sheila.glover@enron.com,"Enron address, no mailbox",,9,8,1,6,0.0026381826081038236,59
+kristina.mordaunt@enron.com,"Enron address, no mailbox",,9,0,9,5,0.0001888451497128521,60
+georgeanne.hodges@enron.com,"Enron address, no mailbox",,9,2,7,12,0.02845256515569591,61
+david.port@enron.com,"Enron address, no mailbox",,9,4,5,7,0.008537512295838781,62
+tana.jones@enron.com,custodian,jones-t,9,2,7,9,0.01018904184127716,63
+samantha.boyd@enron.com,"Enron address, no mailbox",,9,1,8,8,0.006051044111555018,64
+shona.wilson@enron.com,"Enron address, no mailbox",,9,2,7,14,0.013206902034414344,65
+mark.haedicke@enron.com,custodian,haedicke-m,9,2,7,8,0.01477364050404553,66
+essie.locklear@enron.com,"Enron address, no mailbox",,9,1,8,6,0.0043597168597168615,67
+donette.dewar@enron.com,"Enron address, no mailbox",,8,0,8,4,0.002110725641744697,68
+sheila.tweed@enron.com,"Enron address, no mailbox",,8,1,7,5,0.007915497430566366,69
+jeff.donahue@enron.com,"Enron address, no mailbox",,8,0,8,6,0.06549928237652854,70
+b..sanders@enron.com,custodian,sanders-r,8,3,5,11,0.03503716741294342,71
+mark.koenig@enron.com,"Enron address, no mailbox",,8,2,6,7,0.008928768574733873,72
+randy.young@enron.com,"Enron address, no mailbox",,8,1,7,8,0.004466299574526663,73
+eugenio.perez@enron.com,"Enron address, no mailbox",,8,5,3,12,0.025964494948686637,74
+david.gorte@enron.com,"Enron address, no mailbox",,8,0,8,7,0.0005818649607927408,75
+joseph.deffner@enron.com,"Enron address, no mailbox",,8,2,6,5,0.0019165879188868837,76
+stinson.gibner@enron.com,"Enron address, no mailbox",,8,1,7,3,3.364061724247904e-05,77
+richard.shapiro@enron.com,custodian,shapiro-r,8,2,6,8,0.020756113256113255,78
+susan.bailey@enron.com,custodian,bailey-s,8,0,8,4,0.0013883228937747864,79
+teresa.bushman@enron.com,"Enron address, no mailbox",,8,1,7,4,0.00037381550033537117,80
+james.grace@enron.com,"Enron address, no mailbox",,8,0,8,4,0.0008597217608414008,81
+vance.meyer@enron.com,"Enron address, no mailbox",,8,1,7,4,0.0,82
+brian.redmond@enron.com,"Enron address, no mailbox",,8,2,6,4,0.00035348159907051574,83
+stanley.horton@enron.com,custodian,horton-s,8,2,6,6,0.007937329314866725,84
+carlos.sole@enron.com,"Enron address, no mailbox",,7,2,5,8,0.010586440347647764,85
+meredith.philipp@enron.com,"Enron address, no mailbox",,7,0,7,3,5.791505791505791e-05,86
+a..hughes@enron.com,"Enron address, no mailbox",,7,3,4,9,0.03236185747761624,87
+roseann.engeldorf@enron.com,"Enron address, no mailbox",,7,1,6,3,0.0,88
+jan.johnson@enron.com,"Enron address, no mailbox",,7,0,7,3,0.0,89
+stephanie.panus@enron.com,custodian,panus-s,7,0,7,6,0.0017235192095453353,90
+peter.keohane@enron.com,"Enron address, no mailbox",,7,0,7,3,0.003293751842492963,91
+andrew.fastow@enron.com,"Enron address, no mailbox",,7,2,5,7,0.008770970576217747,92
+jeff.skilling@enron.com,custodian,skilling-j,7,0,7,6,0.011150447927273611,93
+frank.stabler@enron.com,"Enron address, no mailbox",,7,0,7,4,0.0,94
+mark.frevert@enron.com,"Enron address, no mailbox",,6,0,6,4,0.003458342474619062,95
+dan.lyons@enron.com,"Enron address, no mailbox",,6,0,6,2,0.0,96
+john.arnold@enron.com,custodian,arnold-j,6,5,1,5,0.016031524884988043,97
+chris.germany@enron.com,custodian,germany-c,6,2,4,5,0.008128568012057321,98
+hendrix2@alumni.auburn.edu,outside Enron,,6,1,5,2,0.021945683599818938,99
+maricela.trevino@enron.com,"Enron address, no mailbox",,6,0,6,2,0.0,100
+jordan.mintz@enron.com,"Enron address, no mailbox",,6,0,6,5,0.006102603900622687,101
+peter.vecchio@enron.com,"Enron address, no mailbox",,6,0,6,2,0.0,102
+trushar.patel@enron.com,"Enron address, no mailbox",,6,0,6,4,0.0005929641433300714,103
+rex.rogers@enron.com,"Enron address, no mailbox",,6,0,6,4,0.0008589641661082765,104
+paula.rieker@enron.com,"Enron address, no mailbox",,6,2,4,9,0.013173887966622192,105
+f..brawner@enron.com,custodian,brawner-s,6,3,3,4,0.007473220898112632,106
+bill.bowes@enron.com,"Enron address, no mailbox",,6,0,6,4,0.0005109842824745566,107
+mspradling@velaw.com,outside Enron,,6,0,6,3,2.9284794891868744e-05,108
+david.maxwell@enron.com,"Enron address, no mailbox",,6,3,3,10,0.023469436513985913,109
+m..schmidt@enron.com,"Enron address, no mailbox",,6,5,1,11,0.00999297966932571,110
+limor.nissan@enron.com,"Enron address, no mailbox",,6,2,4,4,0.0013302444101079343,111
+bruce.mills@enron.com,"Enron address, no mailbox",,6,1,5,4,0.060988845988846,112
+bonnie.white@enron.com,"Enron address, no mailbox",,5,1,4,4,0.002397636163845259,113
+richard.sanders@enron.com,custodian,sanders-r,5,2,3,3,0.006877380048775047,114
+.taylor@enron.com,custodian,taylor-m,5,1,4,3,0.004056513494994805,115
+matthew.lenhart@enron.com,custodian,lenhart-m,5,2,3,4,0.01322523187176872,116
+ranabir.dutt@enron.com,"Enron address, no mailbox",,5,2,3,9,0.020356684245631723,117
+catherine.clark@enron.com,"Enron address, no mailbox",,5,1,4,4,1.287001287001287e-05,118
+rod.hayslett@enron.com,custodian,hayslett-r,5,0,5,4,0.0802608688833314,119
+jan.cooley@enron.com,"Enron address, no mailbox",,5,1,4,2,0.0007872252375843285,120
+anne.koehler@enron.com,"Enron address, no mailbox",,5,0,5,3,4.3359111636422555e-05,121
+c..giron@enron.com,custodian,giron-d,5,3,2,8,0.03498605748605749,122
+jdilg@velaw.com,outside Enron,,5,0,5,3,0.0033064220113755917,123
+faith.killen@enron.com,"Enron address, no mailbox",,5,0,5,3,0.016562059908692292,124
+l'sheryl.hudson@enron.com,"Enron address, no mailbox",,5,0,5,4,0.002427748947595301,125
+a..martin@enron.com,custodian,martin-t,5,3,2,5,0.0038613188072972003,126
+acurry@velaw.com,outside Enron,,5,1,4,2,0.0,127
+litigation.ljm@enron.com,"Enron address, no mailbox",,5,0,5,2,0.0,128
+jr..legal@enron.com,"Enron address, no mailbox",,5,5,0,2,9.652509652509653e-06,129
+gregory.adams@enron.com,"Enron address, no mailbox",,5,0,5,2,0.0,130
+cheryl.nelson@enron.com,"Enron address, no mailbox",,5,1,4,3,0.0,131
+jeffrey.mcmahon@enron.com,"Enron address, no mailbox",,4,0,4,3,0.0010848732155717294,132
+john.schwartzenburg@enron.com,"Enron address, no mailbox",,4,1,3,3,3.7003539180033044e-05,133
+nancy.corbet@enron.com,"Enron address, no mailbox",,4,0,4,4,4.919757873570978e-05,134
+mike.grigsby@enron.com,custodian,grigsby-m,4,1,3,4,0.021280266828641595,135
+e..haedicke@enron.com,custodian,haedicke-m,4,1,3,4,0.011644381914703118,136
+christopher.calger@enron.com,"Enron address, no mailbox",,4,2,2,9,0.011744520820920373,137
+f..calger@enron.com,"Enron address, no mailbox",,4,2,2,5,0.00595579828851864,138
+ted.murphy@enron.com,"Enron address, no mailbox",,4,0,4,2,0.0,139
+chip.schneider@enron.com,"Enron address, no mailbox",,4,0,4,3,0.0012694292327068723,140
+errol.mclaughlin@enron.com,custodian,mclaughlin-e,4,2,2,3,0.004388674388674388,141
+scott.neal@enron.com,custodian,neal-s,4,1,3,3,0.1040955025917432,142
+jennifer.thome@enron.com,"Enron address, no mailbox",,4,1,3,4,0.0,143
+richard.ring@enron.com,custodian,ring-r,4,1,3,4,0.0,144
+brent.hendry@enron.com,"Enron address, no mailbox",,4,1,3,4,0.0049121886854914245,145
+benjamin.rogers@enron.com,custodian,rogers-b,4,1,3,4,0.007722007722007722,146
+raymond.bowen@enron.com,"Enron address, no mailbox",,4,0,4,3,0.0021493020233725644,147
+paulo.issler@enron.com,"Enron address, no mailbox",,4,4,0,3,0.00021291450637427273,148
+lisa.kang@enron.com,"Enron address, no mailbox",,4,0,4,4,0.0001686412682410314,149
+a..shankman@enron.com,"Enron address, no mailbox",,4,0,4,3,0.004094198413232219,150
+rodney.faldyn@enron.com,"Enron address, no mailbox",,4,1,3,8,0.010782733581041254,151
+elliot.mainzer@enron.com,"Enron address, no mailbox",,4,1,3,4,0.0,152
+rufino.doroteo@enron.com,"Enron address, no mailbox",,4,1,3,5,0.00017804917238577767,153
+jesse.bryson@enron.com,"Enron address, no mailbox",,4,0,4,4,0.0,154
+stacey.bolton@enron.com,"Enron address, no mailbox",,4,1,3,4,0.0,155
+katie.stowers@enron.com,"Enron address, no mailbox",,4,0,4,3,1.0725010725010725e-05,156
+barbd@andrews-kurth.com,outside Enron,,4,0,4,3,0.0009698831804278287,157
+sshackl@swbell.net,outside Enron,,4,1,3,1,0.0,158
+gareth.bahlmann@enron.com,"Enron address, no mailbox",,4,0,4,3,0.0006748836877195684,159
+michelle.thompson@enron.com,"Enron address, no mailbox",,4,2,2,4,4.300756180455429e-06,160
+mary.heinitz@enron.com,"Enron address, no mailbox",,4,0,4,4,0.013358859860658098,161
+tammy.barta@enron.com,"Enron address, no mailbox",,4,0,4,3,0.0001686412682410314,162
+danny.wilson@enron.com,"Enron address, no mailbox",,4,0,4,3,0.0,163
+jennifer.nguyen@enron.com,"Enron address, no mailbox",,4,0,4,1,0.0,164
+cassandra.schultz@enron.com,"Enron address, no mailbox",,4,0,4,2,0.0011100170082297082,165
+cris.sherman@enron.com,"Enron address, no mailbox",,4,1,3,3,0.0029905373844237872,166
+tim.belden@enron.com,"Enron address, no mailbox",,4,1,3,7,0.036034817239568646,167
+kevin.garland@enron.com,"Enron address, no mailbox",,4,2,2,4,0.007794435595097471,168
+lisa.bills@enron.com,"Enron address, no mailbox",,4,1,3,7,0.0030668554887587564,169
+dl-ga-all_enron_worldwide1@enron.com,"Enron address, no mailbox",,4,0,4,2,9.652509652509653e-06,170
+jim.schwieger@enron.com,custodian,schwieger-j,4,2,2,3,0.003275418275418275,171
+vasant.shanbhogue@enron.com,"Enron address, no mailbox",,4,0,4,4,0.0004927427854182071,172
+don.miller@enron.com,"Enron address, no mailbox",,4,0,4,3,0.0038745954554818595,173
+tchandler@velaw.com,outside Enron,,3,0,3,1,0.0,174
+michelle.lokay@enron.com,custodian,lokay-m,3,2,1,11,0.04091055341055341,175
+jeffrey.hodge@enron.com,custodian,hodge-j,3,0,3,2,0.001650552045208559,176
+enron.announcements@enron.com,"Enron address, no mailbox",,3,3,0,2,6.451134270683143e-06,177
+andy.zipper@enron.com,custodian,zipper-a,3,0,3,2,0.11532170264413741,178
+enerfaxtext@enerfax.com,outside Enron,,3,3,0,1,0.0,179
+judy.townsend@enron.com,custodian,townsend-j,3,0,3,1,0.0,180
+mary.clark@enron.com,"Enron address, no mailbox",,3,0,3,3,5.806020843614829e-05,181
+amy.quirsfeld@enron.com,"Enron address, no mailbox",,3,2,1,7,0.0033081295581295577,182
+clement.abrams@enron.com,"Enron address, no mailbox",,3,1,2,2,0.0,183
+mark.whitt@enron.com,custodian,whitt-m,3,2,1,5,2.5804537082732572e-05,184
+enerfaxweb@yahoogroups.com,outside Enron,,3,0,3,1,0.0,185
+enerfax1@bellsouth.net,outside Enron,,3,3,0,1,0.0,186
+linda.robertson@enron.com,"Enron address, no mailbox",,3,1,2,2,0.0,187
+sarah.palmer@enron.com,"Enron address, no mailbox",,3,1,2,4,0.0,188
+joe.parks@enron.com,custodian,parks-j,3,1,2,10,0.0002838499079100583,189
+jill.erwin@enron.com,"Enron address, no mailbox",,3,2,1,10,0.013719330714697048,190
+jennifer.stevenson@enron.com,"Enron address, no mailbox",,3,0,3,2,0.0,191
+tim.despain@enron.com,"Enron address, no mailbox",,3,1,2,4,0.001028706264455504,192
+bob.shults@enron.com,"Enron address, no mailbox",,3,0,3,2,0.0,193
+mark.evans@enron.com,"Enron address, no mailbox",,3,0,3,3,0.0,194
+nora.dobin@enron.com,"Enron address, no mailbox",,3,0,3,3,0.0,195
+jeff.nogid@enron.com,"Enron address, no mailbox",,3,0,3,2,0.007272543333460303,196
+derek.claybrook@enron.com,"Enron address, no mailbox",,3,0,3,2,0.0,197
+nicole.mendez@enron.com,"Enron address, no mailbox",,3,1,2,3,0.013982569301562478,198
+taylr@andrews-kurth.com,outside Enron,,3,0,3,3,0.0015074142737924818,199
+brian.barto@enron.com,"Enron address, no mailbox",,3,1,2,2,0.0,200
+bruce.harris@enron.com,"Enron address, no mailbox",,3,1,2,2,0.0,201
+steven.kean@enron.com,custodian,kean-s,3,2,1,3,0.00114006864006864,202
+lisa.king@enron.com,"Enron address, no mailbox",,3,0,3,3,0.0001686412682410314,203
+marie.heard@enron.com,custodian,heard-m,3,0,3,3,0.00013866881989543255,204
+john.allario@enron.com,"Enron address, no mailbox",,3,3,0,6,0.00663706625075941,205
+matt.smith@enron.com,custodian,smith-m,3,1,2,2,3.2255671353415715e-06,206
+jeffrey.ball@csfb.com,outside Enron,,3,2,1,1,0.0,207
+mfischer@enron.com,custodian (name match),fischer-m,3,0,3,1,0.0,208
+shonnie.daniel@enron.com,"Enron address, no mailbox",,3,1,2,5,0.0006278338676510123,209
+w..white@enron.com,custodian,white-s,3,1,2,3,0.006554352419014074,210
+theresa.brogan@enron.com,"Enron address, no mailbox",,3,0,3,2,3.104890604890605e-05,211
+rob.walls@enron.com,"Enron address, no mailbox",,3,1,2,5,0.04166596573751445,212
+a..howard@enron.com,"Enron address, no mailbox",,3,2,1,5,0.04166596573751445,213
+kevin.howard@enron.com,"Enron address, no mailbox",,3,0,3,3,7.260328107989541e-05,214
+marnie.lamb@enron.com,"Enron address, no mailbox",,3,1,2,3,0.0,215
+susan.rance@enron.com,"Enron address, no mailbox",,3,2,1,21,0.044588014717583516,216
+dale.rasmussen@enron.com,"Enron address, no mailbox",,3,2,1,21,0.05407168502276406,217
+a..lee@enron.com,"Enron address, no mailbox",,3,2,1,9,0.025367626589481242,218
+gary.peng@enron.com,"Enron address, no mailbox",,3,0,3,1,0.0,219
+audrey.robertson@enron.com,"Enron address, no mailbox",,3,1,2,8,0.008783219309535099,220
+chris.loehr@enron.com,"Enron address, no mailbox",,3,0,3,2,0.0,221
+c..gossett@enron.com,"Enron address, no mailbox",,3,0,3,3,0.01945945945945946,222
+dan.dietrich@enron.com,"Enron address, no mailbox",,3,0,3,3,0.0016032622201214634,223
+alan.aronowitz@enron.com,"Enron address, no mailbox",,3,1,2,2,0.0,224
+robert.badeer@enron.com,custodian,badeer-r,3,0,3,3,0.012099273061571965,225
+bill.williams@enron.com,custodian,williams-w3,3,0,3,2,0.00854011455871122,226
+kaminski@enron.com,custodian,kaminski-v,3,3,0,4,0.0006709861357622059,227
+leslie.hiltabrand@enron.com,"Enron address, no mailbox",,3,0,3,1,0.0,228
+margaret.dhont@enron.com,"Enron address, no mailbox",,3,1,2,2,0.0,229
+kam.keiser@enron.com,custodian,keiser-k,3,0,3,2,0.0,230
+scott.palmer@enron.com,"Enron address, no mailbox",,3,0,3,2,0.0,231
+dsullivan@totalise.co.uk,outside Enron,,3,2,1,11,0.013715502358163026,232
+all.houston@enron.com,"Enron address, no mailbox",,3,0,3,2,9.676701406024714e-06,233
+elizabeth.sager@enron.com,custodian,sager-e,3,0,3,2,0.000468468917894635,234
+eric.bass@enron.com,custodian,bass-e,3,1,2,3,0.004628063274600117,235
+chaundra.woods@enron.com,"Enron address, no mailbox",,3,0,3,1,0.0,236
+phillip.love@enron.com,custodian,love-p,3,3,0,8,0.09605093815620132,237
+gail.brownfeld@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,238
+m..tholt@enron.com,custodian,tholt-j,2,1,1,2,3.2255671353415715e-06,239
+dana.gibbs@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,240
+cindy.stark@enron.com,custodian,horton-s,2,2,0,12,0.02304990274915087,241
+d..winfree@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,242
+bryan.hull@enron.com,"Enron address, no mailbox",,2,0,2,2,2.413127413127413e-05,243
+shirley.hudler@enron.com,"Enron address, no mailbox",,2,0,2,2,9.326911720764001e-06,244
+eric.saibi@enron.com,custodian,saibi-e,2,0,2,2,6.435006435006435e-06,245
+stuart.schardin@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,246
+rod.nelson@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,247
+william.bradford@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,248
+steve.ross@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,249
+tony.harris@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,250
+rockford.meyer@enron.com,"Enron address, no mailbox",,2,1,1,2,0.0025962739738113866,251
+f..keavey@enron.com,custodian,keavey-p,2,1,1,1,0.0,252
+jeff.dasovich@enron.com,custodian,dasovich-j,2,1,1,1,0.0,253
+t..hodge@enron.com,custodian,hodge-j,2,0,2,2,0.0013120709852205207,254
+mike.jakubik@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,255
+edward.brady@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,256
+kristen.clause@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,257
+jeff.royed@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,258
+melissa.videtto@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,259
+alejandra.chavez@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,260
+darren.espey@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,261
+kimat.singla@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,262
+james.hungerford@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,263
+mark.mcconnell@enron.com,custodian,mcconnell-m,2,1,1,1,0.0,264
+larry.may@enron.com,custodian,may-l,2,0,2,2,0.016995829129626782,265
+center.dl-portland@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0011160462288281837,266
+christian.yoder@enron.com,"Enron address, no mailbox",,2,2,0,11,0.028957571970036067,267
+rembm@andrews-kurth.com,outside Enron,,2,0,2,1,0.0,268
+dbarbour@andrews-kurth.com,outside Enron,,2,0,2,2,0.009589276590347333,269
+rebecca.mcdonald@enron.com,"Enron address, no mailbox",,2,0,2,2,2.2985617267933227e-05,270
+e..dickson@enron.com,"Enron address, no mailbox",,2,1,1,4,0.0023287898204419877,271
+debra.perlingiere@enron.com,custodian,perlingiere-d,2,0,2,2,0.0,272
+davidlu@nepco.com,outside Enron,,2,0,2,2,0.0,273
+ruth.concannon@enron.com,"Enron address, no mailbox",,2,1,1,6,0.009133955451915199,274
+gene.humphrey@enron.com,"Enron address, no mailbox",,2,2,0,1,0.0,275
+li.sun@enron.com,"Enron address, no mailbox",,2,2,0,1,0.0,276
+eric.boyt@enron.com,"Enron address, no mailbox",,2,1,1,3,0.0,277
+suzanne.adams@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,278
+mark.greenberg@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,279
+keith.miceli@enron.com,"Enron address, no mailbox",,2,0,2,2,0.003280401776642378,280
+john.griffith@enron.com,custodian,griffith-j,2,0,2,2,0.016106161768225397,281
+shelley.corman@enron.com,custodian,corman-s,2,1,1,2,0.003280401776642378,282
+brianc@saltgrass.com,outside Enron,,2,1,1,6,0.0001866151866151866,283
+g..bushman@enron.com,"Enron address, no mailbox",,2,1,1,3,0.00473228569863331,284
+brenda.whitehead@enron.com,custodian,sager-e,2,0,2,1,0.0,285
+rob.cole@enron.com,"Enron address, no mailbox",,2,1,1,4,0.00229447296890906,286
+robert.vote@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,287
+sean.riordan@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,288
+jaime.gualy@enron.com,"Enron address, no mailbox",,2,2,0,2,0.004385456885456885,289
+.williams@enron.com,custodian,williams-j,2,2,0,2,0.0011160462288281837,290
+matt.motley@enron.com,custodian,motley-m,2,0,2,2,1.827821376693557e-05,291
+joe.quenet@enron.com,custodian,quenet-j,2,0,2,2,0.0032754182754182754,292
+kimberly.watson@enron.com,custodian,watson-k,2,1,1,1,0.0,293
+david.lund@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,294
+charles.ward@enron.com,"Enron address, no mailbox",,2,0,2,2,0.006861337545368722,295
+barbara.gray@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,296
+marcelo.parra@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,297
+michael.cilento@enron.com,"Enron address, no mailbox",,2,1,1,5,0.003174680036453036,298
+bruce.smith@enron.com,"Enron address, no mailbox",,2,1,1,5,0.003182636628023094,299
+dgiron1@houston.rr.com,outside Enron,,2,0,2,1,0.0,300
+robert.bruce@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,301
+jnaughto@cwt.com,outside Enron,,2,0,2,1,0.0,302
+john.hodge@enron.com,custodian,hodge-j,2,2,0,1,0.0,303
+rosalee.fleming@enron.com,custodian,lay-k,2,1,1,2,4.99978822206138e-05,304
+wolfmark@us.cibc.com,outside Enron,,2,0,2,1,0.0,305
+tellwood@mayerbrown.com,outside Enron,,2,0,2,1,0.0,306
+charles.delacey@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,307
+mercedes.arango@us.cibc.com,outside Enron,,2,0,2,1,0.0,308
+mniebruegge@mayerbrown.com,outside Enron,,2,0,2,1,0.0,309
+brenda.l.funk@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,310
+schottla@us.cibc.com,outside Enron,,2,0,2,1,0.0,311
+sulld@andrews-kurth.com,outside Enron,,2,0,2,1,0.0,312
+alan.quaintance@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,313
+mcfam@andrews-kurth.com,outside Enron,,2,2,0,16,0.026761858463530214,314
+jdasovic@enron.com,"Enron address, no mailbox",,2,0,2,2,3.2175032175032174e-06,315
+robtaylor@akllp.com,outside Enron,,2,0,2,2,0.0,316
+seanbunk@akllp.com,outside Enron,,2,0,2,2,0.0,317
+ken.rice@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,318
+herman.manis@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,319
+lindsay.long@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,320
+ying.liu@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,321
+don.hammond@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,322
+mark.mullen@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,323
+rd.hawkins@lasvegascogen.com,outside Enron,,2,0,2,1,0.0,324
+karen.jones@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,325
+wayne.mays@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,326
+james.ginty@enron.com,"Enron address, no mailbox",,2,1,1,6,2.0329392867881945e-05,327
+mark.pickering@enron.com,"Enron address, no mailbox",,2,0,2,2,0.002330008554477344,328
+d..steffes@enron.com,custodian,steffes-j,2,0,2,2,1.6127835676707858e-06,329
+shari.stack@enron.com,"Enron address, no mailbox",,2,1,1,5,0.003908760856476736,330
+david.leboe@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0009922265857228484,331
+tyrell.harrison@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,332
+peggy.mahoney@enron.com,"Enron address, no mailbox",,2,1,1,3,0.003275418275418276,333
+eric.thode@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,334
+jeannie.mandelker@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,335
+maureen.mcvicker@enron.com,custodian,kean-s,2,0,2,2,0.0002591534016346048,336
+caroline.abramo@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,337
+rosalyn.lum@enron.com,"Enron address, no mailbox",,2,1,1,6,0.00013601141420690294,338
+angelic.davis@enron.com,"Enron address, no mailbox",,2,0,2,2,0.00016821966507042882,339
+k..dawson@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,340
+pam.becton@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,341
+brian.kerrigan@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,342
+jan.king@enron.com,custodian (name match),king-j,2,0,2,1,0.0,343
+jody.blackburn@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,344
+joan.quick@enron.com,"Enron address, no mailbox",,2,2,0,6,0.014765741722172966,345
+enron@eott.com,outside Enron,,2,0,2,1,0.0,346
+asheers@bear.com,outside Enron,,2,0,2,2,0.0,347
+steve.pruett@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0017526704183781073,348
+gtrivino@hess.com,outside Enron,,2,0,2,1,0.0,349
+mvon@hess.com,outside Enron,,2,0,2,1,0.0,350
+ssemlitz@hess.com,outside Enron,,2,0,2,1,0.0,351
+s..bradford@enron.com,"Enron address, no mailbox",,2,0,2,2,0.00034500573377783456,352
+hal.lenhart@apollogrp.edu,outside Enron,,2,1,1,1,0.0,353
+jesus.melendrez@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0004969186744112783,354
+matt.lorenz@enron.com,"Enron address, no mailbox",,2,1,1,5,0.010984555984555984,355
+david.oxley@enron.com,"Enron address, no mailbox",,2,1,1,2,0.0001663758841312387,356
+robbie.lewis@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,357
+tatiana.waxler@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,358
+jesse.neyman@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0011495199793856174,359
+maria.lebeau@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0006010098134866873,360
+h..chin@enron.com,"Enron address, no mailbox",,2,2,0,1,0.0,361
+tracy.geaccone@enron.com,custodian,geaccone-t,2,0,2,2,0.04157335907335907,362
+lorraine.lindberg@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,363
+tk.lohman@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,364
+steven.harris@enron.com,custodian (name match),harris-s,2,0,2,2,0.0,365
+entertainment_buy.com@enews.buy.com,outside Enron,,2,2,0,2,0.0011164736164736165,366
+mike.mcconnell@enron.com,custodian,mcconnell-m,2,0,2,2,0.0003338034701268148,367
+francisco.leite@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,368
+frank.sayre@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,369
+ginger.dernehl@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,370
+sue.nord@enron.com,"Enron address, no mailbox",,2,1,1,3,0.004908301158301158,371
+chuck.ames@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0982378726739629,372
+stephen.douglas@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,373
+ingrid.immer@williams.com,outside Enron,,2,1,1,1,0.0,374
+dl-ga-all_enron_worldwide2@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,375
+mark.palmer@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0002751677558685895,376
+m..presto@enron.com,custodian,presto-k,2,0,2,2,0.0011164736164736165,377
+chris.dorland@enron.com,custodian,dorland-c,2,0,2,2,6.435006435006435e-06,378
+don.baughman@enron.com,custodian,baughman-d,2,0,2,2,0.002232947232947233,379
+cschwartz@velaw.com,outside Enron,,2,1,1,2,0.0,380
+rudi.zipter@enron.com,"Enron address, no mailbox",,2,0,2,1,0.0,381
+bookspan123101@emsiweb.com,outside Enron,,2,2,0,2,0.0,382
+robert.wilcott@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,383
+darlene.forsyth@enron.com,"Enron address, no mailbox",,2,0,2,2,0.0,384
+bryant.frihart@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,385
+'appling@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,386
+mappling@chematch.com,outside Enron,,1,0,1,1,0.0,387
+linda.simmons@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,388
+e..carter@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,389
+rob.milnthorp@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,390
+james.love@msl.redstone.army.mil,outside Enron,,1,0,1,1,0.0,391
+a..hudler@enron.com,"Enron address, no mailbox",,1,1,0,6,0.007697231052399526,392
+h..boots@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,393
+sue.ford@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,394
+liz.taylor@enron.com,custodian,whalley-l,1,0,1,1,0.0,395
+kevin.brady@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,396
+l..mims@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,397
+lisa.kinsey@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,398
+amanda.rybarski@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,399
+mark.ng@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,400
+mary.kimball@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,401
+bradford.larson@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0,402
+j..sturm@enron.com,custodian,sturm-f,1,0,1,1,0.0,403
+mike.carson@enron.com,custodian,carson-m,1,0,1,1,0.0,404
+steve.wang@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,405
+robert.benson@enron.com,custodian,benson-r,1,0,1,1,0.0,406
+l..garcia@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,407
+harry.arora@enron.com,custodian,arora-h,1,0,1,1,0.0,408
+j..broderick@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,409
+robert.stalford@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,410
+gautam.gupta@enron.com,"Enron address, no mailbox",,1,1,0,12,0.04232947232947233,411
+hwaizer@cantor.com,outside Enron,,1,0,1,1,0.0,412
+smerkel@espeed.com,outside Enron,,1,0,1,1,0.0,413
+chriscollins@velaw.com,outside Enron,,1,0,1,1,0.0,414
+afried@cantor.com,outside Enron,,1,0,1,1,0.0,415
+ragoldberg@swidlaw.com,outside Enron,,1,0,1,1,0.0,416
+awills@velaw.com,outside Enron,,1,0,1,1,0.0,417
+harry.reasoner@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,418
+dilg@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,419
+schwartz@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,420
+rastin@velaw.com,outside Enron,,1,1,0,7,0.0055418861834785485,421
+l..carson@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,422
+susan.flynn@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,423
+plucci@ect.enron.com,custodian (name match),lucci-p,1,0,1,1,0.0,424
+kenneth_lay@enron.com,custodian (name match),lay-k,1,0,1,1,0.0,425
+jeffrey_fountain@bankone.com,outside Enron,,1,1,0,3,6.451134270683143e-06,426
+e.murrell@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,427
+andres.balmaceda@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,428
+jad.doan@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,429
+elizabeth.tilney@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,430
+jgoldflam@cantor.com,outside Enron,,1,0,1,1,0.0,431
+enerfax@yahoogroups.com,outside Enron,,1,0,1,1,0.0,432
+enerfax1@aol.com,outside Enron,,1,1,0,1,0.0,433
+mhendrick@velaw.com,outside Enron,,1,0,1,1,0.0,434
+damon.harvey@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,435
+elizabeth.linnell@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,436
+laura.schwartz@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,437
+james.steffes@enron.com,custodian (name match),steffes-j,1,0,1,1,0.0,438
+ann.schmidt@enron.com,"Enron address, no mailbox",,1,1,0,13,0.013746359632283715,439
+john.suarez@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,440
+dan.dorland@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,441
+larry.valderrama@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,442
+patrick.hanse@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,443
+sherry.dawson@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,444
+mark.muller@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,445
+james.centilli@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,446
+susan.scott@enron.com,custodian,scott-s,1,0,1,1,0.0,447
+kevin.hyatt@enron.com,custodian,hyatt-k,1,0,1,1,0.0,448
+jeffery.fawcett@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,449
+dgiron@enron.com,custodian (name match),giron-d,1,0,1,1,0.0,450
+greg.johnston@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,451
+fool@motleyfool.com,outside Enron,,1,1,0,1,0.0,452
+kitchen@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,453
+jeffrey.shankman@enron.com,custodian,shankman-j,1,0,1,1,0.0,454
+william.giuliani@enron.com,"Enron address, no mailbox",,1,1,0,6,0.0026842960608490342,455
+lucy.ortiz@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0,456
+jeldredge@velaw.com,outside Enron,,1,0,1,1,0.0,457
+sladana-anna.kulic@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,458
+victor.guggenheim@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,459
+adarsh.vakharia@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,460
+aneela.charania@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,461
+donna.lowry@enron.com,"Enron address, no mailbox",,1,1,0,9,0.007489046326775906,462
+c..koehler@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,463
+john.west@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,464
+dennis.vegas@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,465
+john.ambler@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,466
+shelly.mansfield@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,467
+pamela.daily@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,468
+e..campos@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,469
+michael.ratner@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,470
+mara.gonzalez@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,471
+james.weitekamp@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,472
+kathy.campos@enron.com,"Enron address, no mailbox",,1,1,0,8,0.057445302445302444,473
+casey.evans@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,474
+margaret.maddox@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,475
+sbarber@velaw.com,outside Enron,,1,0,1,1,0.0,476
+droark@velaw.com,outside Enron,,1,0,1,1,0.0,477
+all.america@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,478
+j..kaminski@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,479
+c.thompson@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,480
+scott.josey@enron.com,"Enron address, no mailbox",,1,1,0,3,0.0020890447945230185,481
+amy.krone@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,482
+juman@espeed.com,outside Enron,,1,0,1,1,0.0,483
+eksasson@swidlaw.com,outside Enron,,1,0,1,1,0.0,484
+corry.bentley@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,485
+gary.foster@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,486
+john.valdes@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,487
+russ.severson@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,488
+lisa.best@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,489
+laynie.east@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,490
+stephanie.smith@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,491
+carole.frank@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,492
+darron.giron@enron.com,custodian,giron-d,1,1,0,1,0.0,493
+mark.ruane@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,494
+derek.wilson@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,495
+s..fastow@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,496
+lavorato@enron.com,custodian,lavorado-j,1,1,0,2,0.0011164736164736165,497
+deb.korkmas@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,498
+pat.radford@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,499
+courtney.votaw@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,500
+marcus.nettelton@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,501
+rahil.jafry@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0011164736164736165,502
+paul.lucci@enron.com,custodian (name match),lucci-p,1,0,1,1,0.0,503
+roxanne.mellen@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,504
+veronica.medrano@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,505
+mnierva@bear.com,outside Enron,,1,0,1,1,0.0,506
+jvalbrun@bear.com,outside Enron,,1,0,1,1,0.0,507
+gary.hickerson@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,508
+brandi.morris@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,509
+greg.caudell@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,510
+brandon.neff@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,511
+anthony.campos@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,512
+stacey.richardson@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,513
+georgi.landau@enron.com,"Enron address, no mailbox",,1,1,0,7,0.006583326286305161,514
+robert.superty@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,515
+s..theriot@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,516
+m.hall@enron.com,"Enron address, no mailbox",,1,1,0,4,0.01631814413769301,517
+e.taylor@enron.com,custodian,taylor-m,1,0,1,1,0.0,518
+n..gray@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0011160462288281837,519
+kristi.fredericks@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,520
+brad.carey@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,521
+stacy.hardy@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,522
+stephen.wolfe@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,523
+jay.webb@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,524
+greg.piper@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,525
+brad.richter@enron.com,"Enron address, no mailbox",,1,1,0,4,0.00662802296158219,526
+jonathan.mckay@enron.com,custodian,mckay-j,1,0,1,1,0.0,527
+greg.frers@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,528
+l..nicolay@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,529
+deville@lcc.net,outside Enron,,1,0,1,1,0.0,530
+trevor.randolph@enron.com,"Enron address, no mailbox",,1,1,0,2,6.558653175194531e-05,531
+lora.sullivan@enron.com,"Enron address, no mailbox",,1,1,0,3,1.6087516087516087e-06,532
+h..douglas@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,533
+sherri.sera@enron.com,custodian,skilling-j,1,1,0,2,0.0,534
+kelly.kimberly@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,535
+gina.taylor@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,536
+christie.patrick@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,537
+jeaster@reliant.com,outside Enron,,1,1,0,1,0.0,538
+rbaird@velaw.com,outside Enron,,1,0,1,1,0.0,539
+greg.woulfe@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,540
+h..foster@enron.com,"Enron address, no mailbox",,1,1,0,3,0.005032069597282113,541
+dl-ga-all_enron_worldwide@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,542
+chairman.ken@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,543
+jimmy.simien@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,544
+chris.mallory@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,545
+sean.crandall@enron.com,custodian,crandell-s,1,0,1,1,0.0,546
+jeff.richter@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,547
+tom.alonso@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,548
+'ball@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,549
+portland.origination@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,550
+sherri.griffin@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,551
+mark.meier@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,552
+ebass@enron.com,custodian (name match),bass-e,1,0,1,1,0.0,553
+eblastoff@rocketball.com,outside Enron,,1,1,0,1,0.0,554
+baker@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0,555
+john.knock@elpaso.com,outside Enron,,1,1,0,1,0.0,556
+j.miller@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,557
+debra.davidson@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,558
+jerry.britain@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,559
+w..pereira@enron.com,custodian,pereira-s,1,1,0,1,0.0,560
+gregory.schockling@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,561
+janel.guerrero@enron.com,"Enron address, no mailbox",,1,1,0,2,0.001632882882882883,562
+bstclair@dellnet.com,outside Enron,,1,0,1,1,0.0,563
+tjfarmer@houston.rr.com,outside Enron,,1,0,1,1,0.0,564
+j..farmer@enron.com,custodian,farmer-d,1,1,0,1,0.0,565
+bunks@andrews-kurth.com,outside Enron,,1,0,1,1,0.0,566
+steve.lafontaine@bankofamerica.com,outside Enron,,1,0,1,1,0.0,567
+sdaniel@ect.enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,568
+adam.umanoff@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,569
+maria.aguilera-peon@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,570
+venturewire@venturewire.com,outside Enron,,1,1,0,1,0.0,571
+jason.peters@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,572
+becky.spencer@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,573
+richard.laird@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,574
+ace.roman@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,575
+people@venturewire.com,outside Enron,,1,1,0,1,0.0,576
+milagros.velasquez@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,577
+david.haug@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,578
+jon.chapman@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,579
+linda.noske@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,580
+mike.swerzbin@enron.com,custodian,swerzbin-m,1,0,1,1,0.0,581
+m..driscoll@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,582
+mark.fischer@enron.com,custodian (name match),fischer-m,1,0,1,1,0.0,583
+diana.scholtes@enron.com,custodian,scholtes-d,1,0,1,1,0.0,584
+jill.chatterton@enron.com,"Enron address, no mailbox",,1,1,0,12,0.02954547245395402,585
+robyn.zivic@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,586
+dutch.quigley@enron.com,custodian,quigley-d,1,1,0,1,0.0,587
+michael.etringer@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,588
+mike.maggi@enron.com,custodian,maggi-m,1,0,1,1,0.0,589
+fdjn@aol.com,outside Enron,,1,0,1,1,0.0,590
+mark.brand@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,591
+bill.brown@enron.com,"Enron address, no mailbox",,1,1,0,4,0.0026512718804871886,592
+carol.essig@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,593
+l..funk@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,594
+teresa.callahan@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,595
+gary@cioclub.com,outside Enron,,1,1,0,1,0.0,596
+c.b@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,597
+erwollam@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,598
+feder.t@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,599
+chet_fenner@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,600
+k.c@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,601
+david.marshall@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,602
+dan.boyle@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,603
+dcagle@mariner-energy.com,outside Enron,,1,1,0,8,0.014795122651669785,604
+ellen.wallumrod@enron.com,"Enron address, no mailbox",,1,1,0,3,0.001237645847012888,605
+deborah.culver@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,606
+sherron.watkins@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,607
+tom.fischbach@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,608
+cynthia.harkness@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,609
+joan.collins@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,610
+cindy.olson@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,611
+laurel.adams@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,612
+james.studdert@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,613
+ed.mcmichael@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,614
+larry.cash@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,615
+greg.couch@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,616
+j..miller@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,617
+team.response@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0011160462288281837,618
+jose.bestard@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,619
+billm@hammondshomes.com,outside Enron,,1,0,1,1,0.0,620
+henderson'.'bob@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,621
+d..josey@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,622
+mark.smith@enron.com,custodian (name match),smith-m,1,1,0,6,0.13767419869149253,623
+.hall@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,624
+gstorey@ect.enron.com,custodian (name match),storey-g,1,0,1,1,0.0,625
+surfn.go@americawest.com,outside Enron,,1,1,0,1,0.0,626
+michael.benien@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,627
+mark.lindsey@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,628
+daniel.falcone@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,629
+chris.abel@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,630
+timothy.detmering@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,631
+shonnie.david@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,632
+kelly.zelikovitz@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,633
+richard.clark@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,634
+allan.keel@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,635
+mark.schroeder@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,636
+brett.wiggs@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,637
+paul.dawson@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,638
+paul.hennemeyer@enron.com,"Enron address, no mailbox",,1,1,0,4,0.005501930501930502,639
+joseph.hirl@enron.com,"Enron address, no mailbox",,1,1,0,2,4.254499790214077e-05,640
+ross.newlin@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,641
+jeffrey.gossett@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,642
+c.r.zander@worldnet.att.net,outside Enron,,1,0,1,1,0.0,643
+john.chambers@bisys.com,outside Enron,,1,0,1,1,0.0,644
+erwollam@hotmail.com,outside Enron,,1,0,1,1,0.0,645
+chet_fenner@bmc.com,outside Enron,,1,0,1,1,0.0,646
+lawfeder@msn.com,outside Enron,,1,0,1,1,0.0,647
+c.r.zander@att.net,outside Enron,,1,0,1,1,0.0,648
+knipe3@msn.com,outside Enron,,1,0,1,1,0.0,649
+bcorrier@cox-internet.com,outside Enron,,1,0,1,1,0.0,650
+1.14166227.-2@multexinvestornetwork.com,outside Enron,,1,1,0,1,0.0,651
+ben.freeman@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,652
+erik.simpson@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,653
+ken.shulklapper@enron.com,"Enron address, no mailbox",,1,1,0,3,1.287001287001287e-05,654
+n..gilbert@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,655
+dcohen@wilmer.com,outside Enron,,1,0,1,1,0.0,656
+robert.eickenroht@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,657
+ted.chavez@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,658
+paul.cherry@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,659
+rebecca.sanchez@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0023978476603634985,660
+e..jones@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,661
+kenton.erwin@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,662
+eric.merten@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,663
+steven.mccarrel@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,664
+tracy.ngo@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,665
+natalie.bondareva@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,666
+vladi.pimenov@enron.com,custodian,pimenov-v,1,1,0,1,0.0,667
+executive.office@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,668
+endofitem@ebay.com,outside Enron,,1,1,0,1,0.0,669
+gina.karathanos@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,670
+larry.hunter@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,671
+janette.elbertson@enron.com,custodian,haedicke-m,1,0,1,1,0.0,672
+carol.st.@enron.com,"Enron address, no mailbox",,1,1,0,3,0.0013066439693579402,673
+beth.ryan@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,674
+nicki.daw@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,675
+randal.maffett@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,676
+tonai.lehr@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,677
+marsha.schiller@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,678
+michael.miller@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,679
+kimberly.hillis@enron.com,custodian,lavorato-j,1,0,1,1,0.0,680
+beverly.stephens@enron.com,custodian,delainey-d,1,0,1,1,0.0,681
+kay.chapman@enron.com,custodian,delainey-d,1,1,0,12,0.0284414406966359,682
+martin.cuilla@enron.com,custodian,cuilla-m,1,0,1,1,0.0,683
+michael.tribolet@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,684
+john.sherriff@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,685
+michael.brown@enron.com,"Enron address, no mailbox",,1,1,0,3,0.0032829870687013547,686
+jerry.seade@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,687
+lisa.druzbik@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,688
+kevin.miller@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,689
+brian.hendon@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,690
+zachary.mccarroll@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,691
+rsilvay@hess.com,outside Enron,,1,0,1,1,0.0,692
+ppipitone@andrews-kurth.com,outside Enron,,1,0,1,1,0.0,693
+amin.maredia@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,694
+vkamins@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,695
+robert.williams@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,696
+kevin.bosse@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,697
+lindy.donoho@enron.com,custodian,donoho-l,1,0,1,1,0.0,698
+paul.y'barbo@enron.com,custodian,ybarbo-p,1,0,1,1,0.0,699
+cheryl.costa@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,700
+carolyn.george@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,701
+timothy.blanchard@enron.com,"Enron address, no mailbox",,1,1,0,3,0.0010966928260161344,702
+robtaylor@andrews-kurth.com,outside Enron,,1,0,1,1,0.0,703
+chris.sherman@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,704
+rebecca.walker@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,705
+ben.jacoby@enron.com,"Enron address, no mailbox",,1,1,0,3,0.002232947232947233,706
+thomas.h.bauer@us.andersen.com,outside Enron,,1,0,1,1,0.0,707
+richard.a.sibery@us.andersen.com,outside Enron,,1,1,0,3,0.0022320924576563674,708
+bill.kefalas@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,709
+hardie.davis@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,710
+terri.harlan@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,711
+gail.tholen@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,712
+michael.kim@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,713
+michael.moscoso@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,714
+amita.gosalia@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,715
+michael.hinds@ljminvestments.com,outside Enron,,1,0,1,1,0.0,716
+amy_harvey@dc.kirkland.com,outside Enron,,1,1,0,8,0.0037348126601758143,717
+michael.moran@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,718
+bill.cordes@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,719
+steve.hotte@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,720
+james.prentice@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,721
+phil.lowry@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,722
+gary.smith@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,723
+julia.white@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,724
+paul.m.barry@us.andersen.com,outside Enron,,1,0,1,1,0.0,725
+hughes@enron.com,"Enron address, no mailbox",,1,1,0,4,0.0017211753528817444,726
+enron.action@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,727
+rob.taylor@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,728
+k..heathman@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,729
+lindsay.culotta@enron.com,"Enron address, no mailbox",,1,1,0,9,0.01963725271995949,730
+scott.dieball@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,731
+jeffrey.sherrick@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,732
+nicole.alvino@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0,733
+mike.miller@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,734
+trogg522@aol.com,outside Enron,,1,0,1,1,0.0,735
+michael.croffie@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,736
+rick.carson@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,737
+skean@enron.com,custodian (name match),kean-s,1,0,1,1,0.0,738
+swulfe@velaw.com,outside Enron,,1,0,1,1,0.0,739
+j.metts@enron.com,"Enron address, no mailbox",,1,1,0,6,0.0073393485048076235,740
+t..lucci@enron.com,custodian,lucci-p,1,0,1,1,0.0,741
+don.baldridge@enron.com,"Enron address, no mailbox",,1,1,0,3,2.2522522522522523e-05,742
+dfarmer@ect.enron.com,custodian (name match),farmer-d,1,0,1,1,0.0,743
+brian.stanley@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,744
+keith.dodson@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0011160462288281837,745
+james.harris@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,746
+ace.roman@ljminvestments.com,outside Enron,,1,0,1,1,0.0,747
+laura.bosek@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,748
+peggy.determeyer@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,749
+teresa.aguilera-peon@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,750
+ayesha.kanji@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,751
+stacey.wales@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,752
+v..reed@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,753
+milagros.daetz@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,754
+david.allan@enron.com,"Enron address, no mailbox",,1,1,0,10,0.00011583011583011582,755
+kate.symes@enron.com,custodian,symes-k,1,0,1,1,0.0,756
+ryan.langan@ripcity.com,outside Enron,,1,1,0,1,0.0,757
+chris.booth@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,758
+l..gay@enron.com,custodian,gay-r,1,0,1,1,0.0,759
+esaibi@houston.rr.com,outside Enron,,1,1,0,2,6.451134270683143e-06,760
+s..pollan@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,761
+patrick.tucker@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,762
+jay.johnson@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,763
+ksammons@susmangodfrey.com,outside Enron,,1,1,0,4,0.00527444693715634,764
+steven.wolf@entergykoch.com,outside Enron,,1,0,1,1,0.0,765
+l..kelly@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,766
+pruett@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,767
+larry.izzo@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,768
+ozzie.pagan@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,769
+j.harris@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,770
+kevin.kindall@enron.com,"Enron address, no mailbox",,1,1,0,2,0.0,771
+crystal.reyna@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,772
+kyle.kitagawa@enron.com,"Enron address, no mailbox",,1,1,0,3,0.0034809727015188683,773
+gilsmith@houston.rr.com,outside Enron,,1,0,1,1,0.0,774
+gary.bryan@enron.com,"Enron address, no mailbox",,1,1,0,1,0.0,775
+k_lay@enron.com,custodian (name match),lay-k,1,0,1,1,0.0,776
+ken_lay@enron.com,custodian (name match),lay-k,1,0,1,1,0.0,777
+godfrey.h.@enron.com,"Enron address, no mailbox",,1,0,1,1,0.0,778
+monika.causholli@enron.com,custodian,causholli-m,1,0,1,1,0.0,779

@@ -1,0 +1,21 @@
+email_id,baseline,date_utc,sender,recipient_count,subject,terms
+d70517f88209086e0ec4d31e8892bf14,B2 internal sender,2001-11-15 16:50:46+00:00,['richard.a.sibery@us.andersen.com'],3,Document and Electronic File Request,['ljm']
+4d22aaefcad22b53abf6ee9b735f8d0f,B2 internal sender,2001-10-25 00:04:16+00:00,['rastin@velaw.com'],7,Shell-Shocked Enron Parts With CFO.htm,['ljm']
+b512f7c513038c0be64957bee2aec6e1,B2 internal sender,2001-12-20 02:12:11+00:00,['vkaminski@aol.com'],1,Raptors,"['raptor', 'ljm']"
+dcea636fae6ef0329794697a4d60db09,B2 internal sender,2002-01-30 06:03:58+00:00,['enerfaxtext@enerfax.com'],1,Natural Gas Futures Rally on Late Short-Covering,['ljm']
+d93ab2715e6a4a2895ee911530f11bdc,B2 internal sender,2000-12-13 19:11:00+00:00,['amy_harvey@dc.kirkland.com'],8,Re: Transfer of Blue Dog Turbines into E-Next Generation LLC,['ljm']
+f29ab66b1dcba91b17762c2506b9f8d1,B3 not a broadcast,2000-11-09 09:03:00+00:00,['brian.steinbrueck@enron.com'],25,Hawaii 125-0 Facility Agreement,['hawaii_125']
+faf5e244047901590dcc14cd97b326f8,B3 not a broadcast,2001-10-29 16:45:06+00:00,['kirk.neuner@enron.com'],31,RE: Need a Little Help,['ljm']
+ed167a09627bdb706410b1f9039f05ef,B3 not a broadcast,2001-05-31 11:21:00+00:00,['kate.cole@enron.com'],30,FW: Sale of East Coast Power L.L.C.,['jedi']
+2892d4c5ba0c5c4c48b50758af597eea,B3 not a broadcast,2001-11-01 05:35:43+00:00,['no.address@enron.com'],0,Important Announcement Regarding Document Preservation,"['raptor', 'ljm', 'chewco']"
+892be893219b28d0442f735ea783ecb7,B3 not a broadcast,2000-11-28 18:06:00+00:00,['brad.alford@enron.com'],21,11-28-00 EPG/ECP Transaction Update,"['jedi', 'condor']"
+7806ab76fa0f11b77ac111f369cb4f71,B4 has retrieval text,2002-01-18 21:12:05+00:00,['j.kaminski@enron.com'],1,FW: SEC depostion,['ljm']
+e7a9425f9a2107e7e7c837e0158639c7,B4 has retrieval text,2002-05-02 15:43:29+00:00,['chris.germany@enron.com'],2,FW: Plans for New Energy Company,['whitewing']
+f7f329de94d6c95e8398887cccd9a293,B4 has retrieval text,2002-04-24 00:42:10+00:00,['joan.quick@enron.com'],2,juniper ownership,['jedi']
+c64ddcbef89a5a115d498e35f410c237,B4 has retrieval text,2002-01-18 21:11:49+00:00,['j.kaminski@enron.com'],1,FW: SEC depostion,['ljm']
+1444650fd2885dd8c23a898f1cb47496,B4 has retrieval text,2002-01-18 21:11:58+00:00,['j.kaminski@enron.com'],1,FW: SEC Letter,['ljm']
+a8c24f6fd2a4580818b3d963b0839d3a,"B5 dated, in window",2002-02-13 20:29:14+00:00,['joe.parks@enron.com'],9,RE: Man Night,['raptor']
+1a0ba658e2e29083cd56e7bc146fab3e,"B5 dated, in window",2002-01-29 16:49:50+00:00,['team.response@enron.com'],3,TEAM 4 - HR ENERGY & COMMERCE SUBPOENA (1) (01/14/02) AND (2) (12/10/01),"['raptor', 'ljm', 'chewco', 'jedi']"
+2a111c6e16764a0e251d5586ae1b9731,"B5 dated, in window",2002-01-17 22:13:19+00:00,['eric.boyt@enron.com'],2,"FW: Termination of Swaps - Cresendo, Juniper, Cgas, East Sour Lake ( Hanson)","['jedi', 'trutta']"
+44375f22b78f38bab227c5fb7fcf83e7,"B5 dated, in window",2002-01-02 16:59:55+00:00,['sarah.palmer@enron.com'],1,Enron Mentions -- 01/02/02-12/31/01,"['raptor', 'ljm', 'chewco', 'jedi', 'rhythms', 'bobcat']"
+98c2cd20203bebf2f8e435127a6c4809,"B5 dated, in window",2002-01-29 14:40:42+00:00,['sarah.palmer@enron.com'],1,Enron Mentions -- 01/29/02,['ljm']

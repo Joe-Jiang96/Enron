@@ -1,0 +1,319 @@
+{
+ "run": "20261113T083630222199Z",
+ "rows": 251734,
+ "unique_emails": 249243,
+ "duplicate_copies": 2491,
+ "custodians": 158,
+ "custodian_labels": 258,
+ "no_date_unique": 0,
+ "outside_plot_range": 458,
+ "distinct_senders": 20326,
+ "peak_month": "2001-10",
+ "peak_month_emails": 27628,
+ "peak_month_custodians": 137,
+ "custodian_rows_median": 938,
+ "top10_custodian_share": 0.32007198074157645,
+ "missing_custodian_rows": 2,
+ "share_with_quote_marker": 0.4368307234305477,
+ "share_new_text_empty": 0.07485465991020811,
+ "share_quote_heavy": 0.9568412061316899,
+ "median_full_chars": 753,
+ "p99_full_chars": 15605,
+ "share_mass_mailing": 0.04747174444217089,
+ "share_external_sender": 0.2144974984252316,
+ "spe_unique": 911,
+ "spe_share_of_corpus": 0.003655067544524821,
+ "spe_with_copies": 12,
+ "spe_in_new_text": 471,
+ "spe_quoted_only": 440,
+ "spe_external": 67,
+ "spe_mass": 38,
+ "spe_threads": 472,
+ "spe_senders": 320,
+ "spe_custodians": 88,
+ "spe_before_cutoff": 529,
+ "spe_after_cutoff": 382,
+ "spe_no_date": 0,
+ "spe_near_cutoff": 3,
+ "spe_after_share": 0.41931942919868276,
+ "corpus_after_share": 0.3115714383152185,
+ "multi_entity": 241,
+ "spe_prime_total": 394,
+ "spe_prime_before": 234,
+ "gate_cost": [
+  {
+   "term": "talon",
+   "left_out_and_not_in_subset": 17,
+   "est_real_mentions_lost": 8
+  },
+  {
+   "term": "porcupine",
+   "left_out_and_not_in_subset": 5,
+   "est_real_mentions_lost": 2
+  },
+  {
+   "term": "osprey",
+   "left_out_and_not_in_subset": 41,
+   "est_real_mentions_lost": 25
+  },
+  {
+   "term": "marlin",
+   "left_out_and_not_in_subset": 108,
+   "est_real_mentions_lost": 32
+  },
+  {
+   "term": "rhythms",
+   "left_out_and_not_in_subset": 41,
+   "est_real_mentions_lost": 0
+  },
+  {
+   "term": "timberwolf",
+   "left_out_and_not_in_subset": 4,
+   "est_real_mentions_lost": 3
+  },
+  {
+   "term": "bobcat",
+   "left_out_and_not_in_subset": 6,
+   "est_real_mentions_lost": 4
+  },
+  {
+   "term": "southampton",
+   "left_out_and_not_in_subset": 29,
+   "est_real_mentions_lost": 3
+  },
+  {
+   "term": "hawaii",
+   "left_out_and_not_in_subset": 697,
+   "est_real_mentions_lost": 139
+  },
+  {
+   "term": "cuiaba",
+   "left_out_and_not_in_subset": 194,
+   "est_real_mentions_lost": 34
+  }
+ ],
+ "est_real_mentions_lost": 250.0,
+ "seeds_found": 2,
+ "seeds_total": 2,
+ "seeds_in_subset": 2,
+ "baseline_primary": 152885,
+ "baseline_fallback": 15346,
+ "baseline_spe_kept": 623,
+ "baseline_spe_total": 911,
+ "mapped_addresses": 205,
+ "mapped_custodians": 143,
+ "name_agreement": 0.8341463414634146,
+ "custodians_with_sent_address": 143,
+ "key_people": [
+  {
+   "person": "Andrew Fastow",
+   "status": "appears in addresses only",
+   "spe_sent": 2,
+   "spe_received": 8,
+   "spe_emails_held_in_mailbox": 0
+  },
+  {
+   "person": "Richard Causey",
+   "status": "appears in addresses only",
+   "spe_sent": 1,
+   "spe_received": 13,
+   "spe_emails_held_in_mailbox": 0
+  },
+  {
+   "person": "Ben Glisan",
+   "status": "appears in addresses only",
+   "spe_sent": 2,
+   "spe_received": 13,
+   "spe_emails_held_in_mailbox": 0
+  },
+  {
+   "person": "Michael Kopper",
+   "status": "appears in addresses only",
+   "spe_sent": 0,
+   "spe_received": 3,
+   "spe_emails_held_in_mailbox": 0
+  },
+  {
+   "person": "Jeffrey McMahon",
+   "status": "appears in addresses only",
+   "spe_sent": 0,
+   "spe_received": 6,
+   "spe_emails_held_in_mailbox": 0
+  },
+  {
+   "person": "Jeffrey Skilling",
+   "status": "custodian",
+   "spe_sent": 0,
+   "spe_received": 9,
+   "spe_emails_held_in_mailbox": 13
+  },
+  {
+   "person": "Kenneth Lay",
+   "status": "custodian",
+   "spe_sent": 0,
+   "spe_received": 16,
+   "spe_emails_held_in_mailbox": 9
+  },
+  {
+   "person": "Richard Buy",
+   "status": "custodian",
+   "spe_sent": 8,
+   "spe_received": 23,
+   "spe_emails_held_in_mailbox": 23
+  },
+  {
+   "person": "James Derrick",
+   "status": "custodian",
+   "spe_sent": 16,
+   "spe_received": 25,
+   "spe_emails_held_in_mailbox": 29
+  },
+  {
+   "person": "Jordan Mintz",
+   "status": "appears in addresses only",
+   "spe_sent": 0,
+   "spe_received": 11,
+   "spe_emails_held_in_mailbox": 0
+  },
+  {
+   "person": "Vince Kaminski",
+   "status": "custodian",
+   "spe_sent": 46,
+   "spe_received": 53,
+   "spe_emails_held_in_mailbox": 64
+  },
+  {
+   "person": "Sherron Watkins",
+   "status": "appears in addresses only",
+   "spe_sent": 1,
+   "spe_received": 0,
+   "spe_emails_held_in_mailbox": 0
+  },
+  {
+   "person": "Ryan Siurek",
+   "status": "appears in addresses only",
+   "spe_sent": 2,
+   "spe_received": 39,
+   "spe_emails_held_in_mailbox": 0
+  },
+  {
+   "person": "John Lavorato",
+   "status": "custodian",
+   "spe_sent": 3,
+   "spe_received": 20,
+   "spe_emails_held_in_mailbox": 3
+  },
+  {
+   "person": "Steve Pruett",
+   "status": "appears in addresses only",
+   "spe_sent": 1,
+   "spe_received": 2,
+   "spe_emails_held_in_mailbox": 0
+  }
+ ],
+ "key_status_counts": {
+  "appears in addresses only": 9,
+  "custodian": 6
+ },
+ "network_nodes": 779,
+ "network_edges": 1387,
+ "network_emails": 752,
+ "top_type_counts": {
+  "Enron address, no mailbox": 14,
+  "custodian": 10,
+  "outside Enron": 1
+ },
+ "top_nodes": [
+  {
+   "address": "sara.shackleton@enron.com",
+   "type": "custodian",
+   "emails_handled": 210
+  },
+  {
+   "address": "mary.cook@enron.com",
+   "type": "Enron address, no mailbox",
+   "emails_handled": 99
+  },
+  {
+   "address": "mark.taylor@enron.com",
+   "type": "custodian",
+   "emails_handled": 41
+  },
+  {
+   "address": "carol.clair@enron.com",
+   "type": "custodian",
+   "emails_handled": 41
+  },
+  {
+   "address": "louise.kitchen@enron.com",
+   "type": "custodian",
+   "emails_handled": 39
+  },
+  {
+   "address": "lisa.mellencamp@enron.com",
+   "type": "Enron address, no mailbox",
+   "emails_handled": 37
+  },
+  {
+   "address": "stuart.zisman@enron.com",
+   "type": "Enron address, no mailbox",
+   "emails_handled": 36
+  },
+  {
+   "address": "scott.sefton@enron.com",
+   "type": "Enron address, no mailbox",
+   "emails_handled": 35
+  },
+  {
+   "address": "gordon.mckillop@enron.com",
+   "type": "Enron address, no mailbox",
+   "emails_handled": 35
+  },
+  {
+   "address": "j.kaminski@enron.com",
+   "type": "custodian",
+   "emails_handled": 33
+  }
+ ],
+ "spe_unaddressed_strict": 187,
+ "spe_unaddressed_holder_emails": 171,
+ "spe_unaddressed_share": 0.1877058177826564,
+ "spe_unaddressed_strict_share": 0.2052689352360044,
+ "top_unaddressed_holders": [
+  [
+   "martin-t",
+   37
+  ],
+  [
+   "kitchen-l",
+   35
+  ],
+  [
+   "whalley-g",
+   15
+  ],
+  [
+   "bass-e",
+   9
+  ],
+  [
+   "whalley-l",
+   6
+  ],
+  [
+   "dean-c",
+   6
+  ],
+  [
+   "salisbury-h",
+   5
+  ],
+  [
+   "swerzbin-m",
+   5
+  ]
+ ],
+ "tsne_sample": 9841,
+ "tsne_groups": 8,
+ "tsne_spe_in_sample": 36
+}

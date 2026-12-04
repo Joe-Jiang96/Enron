@@ -1,0 +1,7 @@
+after rule,emails left,unique emails failing this rule alone
+all records,251734,
+B1 unique,249243,
+B2 internal sender,195781,53462
+B3 not a broadcast,185142,13474
+B4 has retrieval text,168411,18657
+"B5 dated, in window",152885,27667

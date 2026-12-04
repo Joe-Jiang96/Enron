@@ -1,0 +1,3 @@
+seed,found,email_id,copy,custodian,date_local,sender,recipients,in_subset,terms_in_text,subset_terms
+"Kaminski: ""LJM/Raptor valuations"" (Oct 4, 2001)",True,c9732ecec3d1333cbf8ce9d461b7fe7f,False,Buy-R,2001-10-04 08:27,j.kaminski@enron.com,ryan.siurek@enron.com,True,"raptor, ljm","raptor, ljm"
+"Pruett: ""CGAS Hawaii Sec 125 Trust"" (May 2, 2001)",True,f6a682d86455b20afb09bfde1adf2b76,False,Lavorado-J,2001-05-02 16:40,pruett@enron.com,john.lavorato@enron.com,True,"hawaii_125, hawaii",hawaii_125

@@ -1,0 +1,18 @@
+measure,value
+Unique emails in subset,911
+Share of all unique emails,0.37%
+Distinct subjects after removing RE/FW (thread proxy),472
+Distinct sender addresses,320
+Custodians holding a first copy,88
+Emails also held in other mailboxes (copies),12
+Term found in new text,471
+Quoted-only (term appears only in quoted or forwarded text),440
+Sender outside Enron,67
+Mass mailings (> 20 recipients),38
+Matches more than one entity group,241
+Before cutoff (2001-10-16T00:00:00 Houston),529
+On or after cutoff,382
+No date,0
+Within 24 hours of the cutoff (date uncertain),3
+Share of subset on or after cutoff,41.9%
+Share of whole corpus on or after cutoff,31.2%

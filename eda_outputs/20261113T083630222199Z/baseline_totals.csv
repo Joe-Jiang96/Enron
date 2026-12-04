@@ -1,0 +1,12 @@
+measure,value
+Rows in analysis table (mailbox copies),251734
+Unique emails (is_duplicate_copy == False),249243
+Duplicate copies,2491
+Share of rows that are duplicate copies,1.0%
+"Custodians (mailboxes, labels case-folded)",158
+Custodian labels before case-folding,258
+Distinct sender addresses (unique emails),20326
+Unique emails with no date,0
+Earliest date (Houston),1979-12-31
+Latest date (Houston),2044-01-04
+Unique emails outside 1998-01 to 2002-12,458

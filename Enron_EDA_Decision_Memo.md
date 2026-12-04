@@ -1,7 +1,7 @@
 # Enron EDA decision memo
 
-Snapshot of cleaning run `20261113T083630222199Z`, produced by `Enron_EDA.ipynb` (sections 1, 2, 3, 5 and 7). Tables and charts are in `eda_outputs/20261113T083630222199Z/`.
-Not done in this pass: monthly SPE rates with an event timeline (item 4) and contrastive term analysis (item 6).
+Snapshot of cleaning run `20261113T083630222199Z`, produced by `Enron_EDA.ipynb` (sections 1 to 7). Tables and charts are in `eda_outputs/20261113T083630222199Z/`.
+Not done in this pass: monthly SPE rates with an event timeline, and contrastive term analysis.
 
 ## What the data looks like
 - **249,243 unique emails** (2,491 further mailbox copies) from **158 mailboxes** (after merging labels that differ only in case; 258 labels in the raw data). Median mailbox: 938 emails; the 10 largest hold 32%.
@@ -43,21 +43,16 @@ Precision is the share of sampled emails (10 per stratum) that use the name in t
 | **How big the SPE pool is** | 911 unique emails (0.37% of the corpus); 472 distinct subjects | The name-based pool is smaller than the proposal's 1,000-per-channel design. Treat it as one candidate source and keep the semantic and lexical channels for emails that never name a vehicle. |
 | **Review pool** | Sender inside Enron, term in the sender's own text, not a mass mailing: 394 emails (234 before the cutoff) | A workable size for human screening before any model-based reranking. |
 | **Cutoff (2001-10-16T00:00:00 Houston)** | 529 before, 382 on or after (41.9% of the pool, against 31.2% of the whole corpus); 3 within 24 hours | The cutoff removes a large share of SPE discussion, including internal legal and finance email after the announcement. The group should decide whether to keep it for ranking and still read later internal emails as context. |
+| **Search set** | Section 4: 152,885 primary-baseline emails keep 623 of 911 SPE emails; 15,346 more have no retrieval text | Fit TF-IDF on, and run semantic search over, `body_retrieval` of the primary baseline. Search the fallback set on `body_clean`. Read the excluded SPE sample before final runs. |
 | **Duplicates** | 1.0% of rows are copies; 12 SPE emails have a copy in another mailbox | Rank unique emails only; use `canonical_email_id` to list every mailbox that held a chosen email. |
 
 ## Who is in the data (section 5)
 - **9 of the 15 people named in the Powers report or the proposal examples have no mailbox here**: Andrew Fastow, Richard Causey, Ben Glisan, Michael Kopper, Jeffrey McMahon, Jordan Mintz, Sherron Watkins, Ryan Siurek, Steve Pruett. They appear only through other people's mail, mostly as recipients. 6 do: Jeffrey Skilling, Kenneth Lay, Richard Buy, James Derrick, Vince Kaminski, John Lavorato.
 - For people without a mailbox, the corpus can show what they were sent, not what they wrote or did with it. Evidence of their awareness will come from replies and from emails written by others. The definition's tiers (all three elements in one thread, versus exposure and awareness with a presentation concern) should reflect this.
-- **Who handles SPE emails most:** sara.shackleton (210), mary.cook (99), mark.taylor (41), carol.clair (41), louise.kitchen (39), lisa.mellencamp (37), stuart.zisman (36), gordon.mckillop (35). 14 of the top 25 addresses have no mailbox in the data, so their view is partial and some are legal or finance staff reviewing deals. Handling many emails is not evidence of wrongdoing.
+- **Who handles SPE emails most:** sara.shackleton (210), mary.cook (99), mark.taylor (41), carol.clair (41), louise.kitchen (39), lisa.mellencamp (37), stuart.zisman (36), scott.sefton (35). 14 of the top 25 addresses have no mailbox in the data, so their view is partial and some are legal or finance staff reviewing deals. Handling many emails is not evidence of wrongdoing.
 - **Mailbox holders who are not on the email:** 18.8% of SPE emails sit in a mailbox whose owner is neither sender nor addressee (20.5% under the stricter address map). Most frequent: martin-t (37), kitchen-l (35), whalley-g (15), bass-e (9), whalley-l (6). Possible causes include distribution lists, BCC, address aliases and forwarding; each case needs a look before it counts as evidence of receipt.
 - **Seed emails:** 2 of 2 found, 2 in the SPE pool. They shaped the term list, so this checks the pipeline, not its accuracy.
 
-## Limits and open items
-- Precision labels come from one reviewer, ten emails per stratum, about 200 characters of context. Ask the group to spot-check, especially for the context-required terms.
-- Marlin, Trutta and Project Velocity are not in the Powers report (the proposal is their source). Timberwolf, Bobcat and Southampton are candidate additions; they need page citations before the paper uses them.
-- Which addresses belong to which mailbox is inferred. Sent-folder evidence is strong; name matches are weaker. Address aliases are not merged, except two for Kaminski. Custodian labels with typos (for example `lavorado-j` next to `lavorato-j`) are still separate.
-- Counts measure how often words appear, not wrongdoing. The network measures who handled emails, not who was responsible.
-- Next steps from the original plan: monthly rates with an event timeline, and contrastive term analysis to find vocabulary that does not name a vehicle.
 
 ## Structural baseline (Section 4)
 
@@ -85,3 +80,31 @@ Search set for TF-IDF and semantic search: unique emails (B1) from an Enron send
 | B4 has retrieval text | 5 |
 
 - Excluded SPE emails are sampled in `baseline_excluded_spe_sample.csv` for the group to read. If they matter (e.g. Andersen or Vinson & Elkins writing in), relax B2 or B3, or search them separately.
+
+## Text map of the baseline (Section 6, exploratory only)
+
+t-SNE of TF-IDF/SVD vectors of `body_retrieval` for 9,841 randomly sampled primary-baseline emails (a sample keeps t-SNE fast and readable; group shares are within about 1 percentage point of the full baseline). 8 k-means groups describe the map; the 50-dimension SVD keeps 17% of TF-IDF variance, so the map is a coarse picture. Nothing here changes the baseline or retrieval.
+
+| group | share | top_terms | median_chars | median_recipients | spe_emails_in_sample |
+|---|---|---|---|---|---|
+| 0 | 0.15 | just, going, work, want, good, hope, day, think | 170 | 1.0 | 3 |
+| 1 | 0.057 | deal, schedules, final, hourahead, hour, detected, variances, iso | 231 | 2.0 | 0 |
+| 2 | 0.101 | enron, com, corp, fax, america, north, houston, smith | 284 | 1.0 | 6 |
+| 3 | 0.141 | new, gas, power, energy, enron, market, price, company | 618 | 2.0 | 9 |
+| 4 | 0.03 | fyi, vince, kim, thanks, lynn, rick, jim, jeff | 9 | 1.0 | 0 |
+| 5 | 0.313 | attached, vince, jeff, meeting, time, sent, thank, send | 111 | 1.0 | 12 |
+| 6 | 0.101 | know, let, thanks, need, questions, attached, like, just | 249 | 1.0 | 4 |
+| 7 | 0.106 | thanks, need, help, lynn, kay, jeff, send, kim | 111 | 1.0 | 2 |
+
+- Use the groups to describe what the search set is made of (read the example subjects in `tsne_groups.csv` first). Large groups of routine mail are what TF-IDF and semantic search must rank evidence above.
+- Tight islands are usually repeated templates (e.g. automated scheduling notices) or signature blocks: noise the baseline rules do not yet catch.
+- Group labels are top TF-IDF terms, not names. Descriptive names (as on the semantic-embedding map) come from reading example emails; TF-IDF groups by shared words, embeddings by meaning, so the two maps differ in shape.
+- 36 SPE-subset emails fell in the random sample (black crosses), spread over 6 of 8 groups. SPE discussion does not form its own cluster, which supports query-based retrieval over picking clusters; the count is too small for firmer conclusions.
+- The map is `tsne_map.png`; island spacing and axes carry no meaning.
+
+## Limits and open items
+- Precision labels come from one reviewer, ten emails per stratum, about 200 characters of context. Ask the group to spot-check, especially for the context-required terms.
+- Marlin, Trutta and Project Velocity are not in the Powers report (the proposal is their source). Timberwolf, Bobcat and Southampton are candidate additions; they need page citations before the paper uses them.
+- Which addresses belong to which mailbox is inferred. Sent-folder evidence is strong; name matches are weaker. Address aliases are not merged, except two for Kaminski. Custodian labels with typos (for example `lavorado-j` next to `lavorato-j`) are still separate.
+- Counts measure how often words appear, not wrongdoing. The network measures who handled emails, not who was responsible.
+- Next steps from the original plan: monthly rates with an event timeline, and contrastive term analysis to find vocabulary that does not name a vehicle.

@@ -1,0 +1,9 @@
+quality_flag,unique_emails
+attachment_mentioned,58958
+short_new_text,31913
+quote_split_at_start,18439
+missing_recipients,8487
+too_short_for_minhash,4245
+inline_quotes_removed,4185
+date_outside_inspection_range,285
+header_date_invalid_type,1

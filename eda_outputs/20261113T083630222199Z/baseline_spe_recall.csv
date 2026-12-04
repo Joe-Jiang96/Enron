@@ -1,0 +1,7 @@
+status,SPE emails
+in primary baseline,623
+fallback (no retrieval text),121
+B2 internal sender,67
+"B5 dated, in window",58
+B3 not a broadcast,37
+B4 has retrieval text,5

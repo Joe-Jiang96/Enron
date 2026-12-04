@@ -1,0 +1,16 @@
+person,basis,status,custodian_label,mailbox_rows,addresses_matched,emails_sent_corpus,emails_received_corpus,spe_sent,spe_received,spe_emails_held_in_mailbox
+Andrew Fastow,Powers,appears in addresses only,,0,"andrew.fastow@enron.com, andy.fastow@enron.com, andrew.s.fastow@enron.com",8,352,2,8,0
+Richard Causey,Powers,appears in addresses only,,0,"richard.causey@enron.com, rcausey@enron.com, rick.causey@enron.com",26,743,1,13,0
+Ben Glisan,Powers,appears in addresses only,,0,"ben.glisan@enron.com, bglisan@enron.com, ben_f_glisan@enron.com",8,304,2,13,0
+Michael Kopper,Powers,appears in addresses only,,0,michael.kopper@enron.com,0,81,0,3,0
+Jeffrey McMahon,Powers,appears in addresses only,,0,"jeffrey.mcmahon@enron.com, jeff.mcmahon@enron.com, jmcmahon@enron.com",25,866,0,6,0
+Jeffrey Skilling,Powers,custodian,skilling-j,2359,"jeff.skilling@enron.com, jeff_skilling@enron.com, jeffrey.skilling@enron.com",67,1639,0,9,13
+Kenneth Lay,Powers,custodian,lay-k,3420,"kenneth.lay@enron.com, klay@enron.com, kenneth_lay@enron.com",25,3499,0,16,9
+Richard Buy,Powers,custodian,buy-r,1553,"rick.buy@enron.com, rbuy@ect.enron.com, richard.buy@enron.com",572,1787,8,23,23
+James Derrick,Powers,custodian,derrick-j,1287,"james.derrick@enron.com, james_derrick@enron.com, derrick@enron.com",742,1094,16,25,29
+Jordan Mintz,Powers,appears in addresses only,,0,"jordan.mintz@enron.com, jmintz@enron.com, jordan_mintz@enron.com",35,283,0,11,0
+Vince Kaminski,Powers; proposal example,custodian,kaminski-v,11106,"vince.kaminski@enron.com, j.kaminski@enron.com, vkaminski@aol.com",5616,7595,46,53,64
+Sherron Watkins,Powers,appears in addresses only,,0,sherron.watkins@enron.com,6,21,1,0,0
+Ryan Siurek,Proposal example,appears in addresses only,,0,ryan.siurek@enron.com,7,131,2,39,0
+John Lavorato,Proposal example,custodian,lavorato-j,1389,"john.lavorato@enron.com, lavorato@enron.com, john.j.lavorato@enron.com",1374,3427,3,20,3
+Steve Pruett,Proposal example,appears in addresses only,,0,"steve.pruett@enron.com, pruett@enron.com",6,67,1,2,0
